@@ -6,7 +6,7 @@ import requests
 # OpenRouter API Configuration
 # -------------------------------
 
-OPENROUTER_API_KEY = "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"
+OPENROUTER_API_KEY = ""
 
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
